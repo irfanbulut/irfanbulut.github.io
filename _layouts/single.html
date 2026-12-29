@@ -1,0 +1,32 @@
+---
+layout: default
+---
+
+<div id="main" role="main">
+  {% include sidebar.html %}
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <div class="page__inner-wrap">
+      <header>
+        <h1 class="page__title" itemprop="headline">{{ page.title }}</h1>
+        {% if page.venue %}
+          <p>Published in <i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
+        {% endif %}
+      </header>
+
+      <section class="page__content" itemprop="text">
+        {{ content }}
+
+        {% if page.citation %}
+          <p>Recommended citation: {{ page.citation }}</p>
+        {% endif %}
+        {% if page.link %}
+          <p><a href="{{ page.link }}" class="btn">View publication</a></p>
+        {% endif %}
+      </section>
+
+      {% if page.share %}{% include social-share.html %}{% endif %}
+      {% include post_pagination.html %}
+    </div>
+  </article>
+</div>

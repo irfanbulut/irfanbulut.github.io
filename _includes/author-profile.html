@@ -1,0 +1,43 @@
+{% comment %} Sidebar profile, filled from `author` in _config.yml. Blank fields are hidden. {% endcomment %}
+{% assign author = site.author %}
+
+<div itemscope itemtype="http://schema.org/Person">
+  <div class="author__avatar">
+    <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}">
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name">{{ author.name }}</h3>
+    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn">Follow</button>
+    <ul class="author__urls">
+      {% if author.location %}
+        <li class="author__desktop"><i class="fas fa-location-dot" aria-hidden="true"></i>{{ author.location }}</li>
+      {% endif %}
+      {% if author.employer %}
+        <li class="author__desktop"><i class="fas fa-building-columns" aria-hidden="true"></i>{{ author.employer }}</li>
+      {% endif %}
+      {% if author.uri %}
+        <li><a href="{{ author.uri }}"><i class="fas fa-link" aria-hidden="true"></i>Website</a></li>
+      {% endif %}
+      {% if author.dblp %}
+        <li><a href="{{ author.dblp }}"><i class="ai ai-dblp" aria-hidden="true"></i>DBLP</a></li>
+      {% endif %}
+      {% if author.email %}
+        <li class="author__email"><i class="fas fa-envelope" aria-hidden="true"></i>{{ author.email }}</li>
+      {% endif %}
+      {% if author.googlescholar %}
+        <li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></li>
+      {% endif %}
+      {% if author.orcid %}
+        <li><a href="{{ author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>
+      {% endif %}
+      {% if author.github %}
+        <li><a href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+      {% endif %}
+    </ul>
+  </div>
+</div>

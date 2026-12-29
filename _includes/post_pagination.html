@@ -1,0 +1,14 @@
+{% if page.previous or page.next %}
+  <nav class="pagination">
+    {% if page.previous %}
+      <a href="{{ page.previous.url | relative_url }}" class="pagination--pager" title="{{ page.previous.title | escape_once }}">Previous</a>
+    {% else %}
+      <span class="pagination--pager disabled">Previous</span>
+    {% endif %}
+    {% if page.next %}
+      <a href="{{ page.next.url | relative_url }}" class="pagination--pager" title="{{ page.next.title | escape_once }}">Next</a>
+    {% else %}
+      <span class="pagination--pager disabled">Next</span>
+    {% endif %}
+  </nav>
+{% endif %}
