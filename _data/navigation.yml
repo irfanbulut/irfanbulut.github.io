@@ -1,0 +1,10 @@
+# Header links, in display order.
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Supervision"
+    url: /supervision/
+
+  - title: "CV"
+    url: /cv/
