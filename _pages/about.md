@@ -6,9 +6,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a cybersecurity researcher at [{{ site.author.employer }}]({{ site.author.employer_uri }}). My work focuses on
-malware detection with machine learning, from Android apps and binary executables to network traffic. I have
-also worked on reducing alert fatigue in security operations centers.
+I am a cybersecurity researcher at [{{ site.author.employer }}]({{ site.author.employer_uri }}), working on malware
+detection for Windows, Linux and Android. I combine reverse engineering, network traffic analysis and machine
+learning to detect malicious software, both from its code and from its behavior on the network.
+
+I have also worked on reducing alert fatigue in security operations centers.
 
 ## Recent publications
 
