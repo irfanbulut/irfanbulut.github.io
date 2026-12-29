@@ -10,8 +10,6 @@ I am a cybersecurity researcher at [{{ site.author.employer }}]({{ site.author.e
 detection for Windows, Linux and Android. I combine reverse engineering, network traffic analysis and machine
 learning to detect malicious software, both from its code and from its behavior on the network.
 
-I have also worked on reducing alert fatigue in security operations centers.
-
 ## Recent publications
 
 {% assign recent = site.publications | reverse %}
