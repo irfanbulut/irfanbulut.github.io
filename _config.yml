@@ -1,0 +1,84 @@
+# Site settings. Restart `jekyll serve` after changing this file.
+
+# Site
+locale                   : "en-US"
+title                    : "Irfan BULUT"
+title_separator          : "-"
+description              : "Cybersecurity Researcher"
+url                      : "https://irfanbulut.github.io"
+baseurl                  : ""
+repository               : "irfanbulut/irfanbulut.github.io"
+timezone                 : "Etc/UTC"
+future                   : true # publish entries dated in the future, e.g. forthcoming papers
+
+# Sidebar profile. Blank fields are hidden.
+author:
+  name             : "Irfan BULUT"
+  avatar           : "profile.png" # file in images/
+  bio              : "Cybersecurity Researcher"
+  location         : "Earth"
+  employer         : "KU Leuven University"
+  employer_uri     : "https://www.kuleuven.be"
+  uri              : "https://www.kuleuven.be/wieiswie/en/person/00144776"
+  dblp             : "https://dblp.org/pid/202/7277.html"
+  email            : "name.surname [at] kuleuven.be" # shown as plain text, not a mail link, to limit spam
+  googlescholar    : # URL
+  orcid            : "https://orcid.org/0000-0002-7449-6278"
+  github           : "irfanbulut"
+
+# Headings on the publications page, in display order; keys match `category` in _publications/
+publication_category:
+  books:
+    title: "Books"
+  manuscripts:
+    title: "Journal Articles"
+  conferences:
+    title: "Conference Papers"
+
+# Content
+collections:
+  publications:
+    output: true
+    permalink: /:collection/:path/
+  supervision:
+    output: true
+    permalink: /:collection/:path/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      author_profile: true
+  - scope:
+      path: ""
+      type: publications
+    values:
+      share: true
+  - scope:
+      path: ""
+      type: supervision
+    values:
+      share: true
+
+# Build
+include:
+  - _pages
+exclude:
+  - .github
+  - CHANGELOG.md
+  - Dockerfile
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - local
+  - README.md
+  - vendor
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
